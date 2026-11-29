@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      // Big text on Android works as page zoom: a 412px phone at 130% is only ~317px wide. The game is laid out for
+      // at least 320px, so below that the browser lays the page out at 320px and scales it to fit the screen.
+      if (Math.min(screen.width, innerWidth) < 320)
+        document.querySelector('meta[name=viewport]').content = 'width=320, viewport-fit=cover'
+    </script>
+    <meta name="theme-color" content="#2F6B4F" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <title>Зарядка для ума</title>
+    <script type="module" crossorigin src="./assets/index-CRoXblpN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-TzYFLAlP.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
